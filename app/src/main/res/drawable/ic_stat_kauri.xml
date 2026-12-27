@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Monochrome cowrie shell silhouette for Android status bar & notifications -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2C7.8,2 5,6.1 5,12C5,17.9 7.8,22 12,22C16.2,22 19,17.9 19,12C19,6.1 16.2,2 12,2ZM11.2,19.1C9.1,18.7 7.6,15.7 7.6,12C7.6,8.3 9.1,5.3 11.2,4.9C10.1,7 10.6,9.2 11.6,11.2C12.3,12.6 12.2,14.6 11.2,19.1ZM12.8,19.1C13.9,17 13.4,14.8 12.4,12.8C11.7,11.4 11.8,9.4 12.8,4.9C14.9,5.3 16.4,8.3 16.4,12C16.4,15.7 14.9,18.7 12.8,19.1Z" />
+</vector>

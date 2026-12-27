@@ -1,0 +1,6 @@
+{
+  "name": "Kauri",
+  "description": "Gestion financière personnelle local-first en FCFA avec multi-comptes, budgets, objectifs, récurrents, graphiques et saisie vocale hybride IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
